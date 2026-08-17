@@ -3,7 +3,15 @@
     border: 0;
     box-sizing: border-box;
     list-style: none;
+    
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+    
 }
+
 
 :root{
     --backGoud:rgb(16, 15, 15);
@@ -109,8 +117,16 @@ header{
 .incone{
     grid-area: icones;
     border-left: 1px solid var(--corLetter);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
 }
+.incone i{
+    
+    color: var(--corLetter);
+}
+
 
 
 
@@ -119,8 +135,10 @@ header{
     text-align: center;
     margin-top: 3rem;
     font-size: 7rem;
+    font-weight: 600;
 
 }
+
 
 .caixa2{
     width: 95%;
@@ -188,13 +206,19 @@ header{
 .caixa4 .our-service h3{
     color: var(--corLetter);
 }
+.webMobile{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     border-bottom: 1px solid var(--corLetras2);
+}
 
 .caixa4 .webMobile .web1{
     display: flex;
     align-items: center;
     gap: 15px;
     padding-bottom: 2rem;
-    border-bottom: 1px solid var(--corLetras2);
+   
 }
 
 .caixa4 .webMobile h2{
@@ -205,13 +229,22 @@ header{
     width: 150px;
     border-radius: 15px;
 }
+.icone-puls i{
+    color: var(--corLetter);
+}
 
+.brandIdentity{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--corLetras2);
+}
 .caixa4 .brandIdentity .brad1{
     display: flex;
     align-items: center;
     gap: 15px;
     padding-bottom: 2rem;
-    border-bottom: 1px solid var(--corLetras2);
+   
 }
 
 .caixa4 .brandIdentity .brad1 img{
@@ -221,6 +254,13 @@ header{
 }
 .caixa4 .brandIdentity .brad1 h2{
     color: var(--corLetter);
+}
+.appDevelop{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--corLetras2);
+
 }
 
 .caixa4 .appDevelop .app1{
@@ -238,6 +278,14 @@ header{
     height: 40px;
     width: 150px;
     border-radius: 15px;
+
+}
+
+.consultancy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--corLetras2);
 
 }
 
@@ -263,7 +311,13 @@ header{
 
 }
 
+.packging{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--corLetras2);
 
+}
 
 .caixa4 .packging .pack1{
     display: flex;
@@ -462,6 +516,7 @@ footer{
     border: 1px solid var(--corLetras2);
     border-radius: 20px;
     margin-top: 3rem;
+    margin-bottom: 4rem;
 }
 
 .log2{
@@ -528,6 +583,10 @@ footer{
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 10px;
+}
+.redes i{
+    color: var(--corLetter);
 }
 
 .ano{
